@@ -1,6 +1,8 @@
 # PneumaticCraft: Repressurized
 
 ## CraftTweaker Support
+Thanks https://github.com/Zixxl for getting CraftTweaker integrated!
+
 Supported CraftTweaker commands:
 
 * __Assembly__ - mods.pneumaticcraft.assembly
