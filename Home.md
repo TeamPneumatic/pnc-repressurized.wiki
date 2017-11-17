@@ -39,3 +39,17 @@ Supported CraftTweaker commands:
   * `addRecipe(ILiquidStack liquidInput, IItemStack itemInput, double pressure, double temperature, ILiquidStack output)`
   * `removeRecipe(IIngredient output)`
   * `removeAllRecipes()`
+
+### Examples
+```c
+mods.pneumaticcraft.refinery.addRecipe(<liquid:lava> * 10, [<liquid:water> * 5, <liquid:pyrotheum> * 1]);
+
+mods.pneumaticcraft.pressurechamber.addRecipe([<ore:ingotGold> * 2, <item:apple>], 1.5, [<item:golden_apple>]);
+
+mods.pneumaticcraft.assembly.addLaserRecipe(<item:ingot_iron_compressed> * 2, <item:compressed_iron_gear>);
+
+// temperature is in degrees Kelvin: 273K = 0C
+mods.pneumaticcraft.thermopneumaticprocessingplant.addRecipe(<liquid:water>, <item:redstone>, 3.0, 473, <liquid:redstone>);  // TE destabilized redstone?
+
+mods.pneumaticcraft.heatframecooling.addRecipe(<item:slimeball>, <item:snowball>);
+```
