@@ -1,8 +1,8 @@
 # Amadron and Datapacks
 
-## 1.14.4
+As of 1.14.4, the Amadron system has moved to using [[datapacks|Datapack Overview]] for all core Amadron trades.
 
-As of 1.14.4, the Amadron system has moved to using [[datapacks|Datapack Overview] for all core Amadron trades.
+## 1.14.4
 
 You can add or modify Amadron offers by adding JSON files to your datapack, under `data/<MODID>/pneumaticcraft/amadron_offers/`.
 
