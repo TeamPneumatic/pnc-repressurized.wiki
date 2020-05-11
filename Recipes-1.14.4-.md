@@ -1,10 +1,10 @@
-# Custom PNC:R Recipes in 1.14.4 release
+# Custom PNC:R Recipes in 1.14.4 & 1.15.2 releases
 
-Note: the 1.14.4 release is an interim release before 1.15.2 and will not be receiving any further new features (although much has been added since 1.12.2).  However, the intention is to make this release as stable as possible so it can be used in modpacks with confidence.
+Note: the PNC:R 1.14.4 release is an interim release before 1.15.2 and will not be receiving any further new features (although much has already been added since 1.12.2).  However, the intention is to make this release as stable as possible so it can be used in modpacks with confidence.
 
 ## Datapacks
 
-The 1.14.4 release has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]] for all recipe customisation, as well as for Amadron trades and block heat properties (e.g. the definitions that make Magma blocks able to fuel a Refinery).  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
+As of the 1.14.4 release, PNC:R has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]] for all recipe customisation, as well as for Amadron trades and block heat properties (e.g. the definitions that make Magma blocks able to fuel a Refinery).  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
 
 ### Creating a datapack
 
