@@ -6,12 +6,14 @@ Note: the 1.14.4 release is an interim release before 1.15.2 and will not be rec
 
 The 1.14.4 release has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]].  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
 
+### Creating a datapack
+
 To customise recipes, create yourself a datapack:
 
 * On dedicated server, the pack will be in `<SERVER_ROOT>/world/datapacks/<PACK_NAME>/` 
 * On single player, the pack will be in `<MINECRAFT_DIR>/saves/<WORLD_NAME>/datapacks/<PACK_NAME>/`
 
-In both cases, the datapack folder should contain a `pack.mcmeta` file the looks like:
+In both cases, the datapack folder should contain a `pack.mcmeta` file that looks like this:
 ```
 {
     "pack": {
@@ -20,3 +22,7 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file the looks
     }
 }
 ```
+
+### Adding recipes
+
+
