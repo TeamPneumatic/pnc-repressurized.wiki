@@ -1,6 +1,6 @@
 # PneumaticCraft: Repressurized
 
-## CraftTweaker Support
+## CraftTweaker Support (1.12.2)
 Thanks https://github.com/Zixxl for getting CraftTweaker integrated!
 
 CraftTweaker calls are documented on the official CraftTweaker website: http://crafttweaker.readthedocs.io/
