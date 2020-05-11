@@ -101,7 +101,7 @@ Example recipe:
 * The `max_temp` field defines the temperature in Kelvin below which the cooling process can happen.
 * The `bonus_output` field is optional:
   * The `multiplier` field defines a chance for bonus output for every degree Kelvin that the actual temperature is below the threshold temperature. In the example above, at an actual temperature of 223K (50K below), there is a 50 x 0.01 = 0.5 = 50% chance for a second output item.
-  * The `limit` field defines the maximum possible bonus; In the example above, it is never possible to above a 75% chance for bonus output.
+  * The `limit` field defines the maximum possible bonus; In the example above, it is never possible to get above a 75% chance for bonus output.
 
 #### Pressure Chamber
 
