@@ -93,7 +93,8 @@ Example recipe:
 
 #### Heat Frame Cooling
 
-Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -122,7 +123,8 @@ Example recipe:
 
 #### Pressure Chamber
 
-Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/pressure_chamber/<RECIPE_NAME>.json`
 
 Example recipe:
 
@@ -155,3 +157,33 @@ Example recipe:
 * Each input ingredient *must* have an `item` OR `tag` field.
 * Each `results` field *must* have an `item` field and *may* have a `count` field (defaults to 1 if ommitted).
 * The `pressure` field defines the minimum pressure for the crafting operation to happen. If this is < 0, then the pressure chamber's pressure must be *lower* than the recipe's pressure; it is the absolute value that is considered.
+
+#### Refinery 
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/refinery/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
+
+Example recipe:
+```
+{
+  "input": {
+    "type": "pneumaticcraft:fluid",
+    "tag": "forge:oil",
+    "amount": 10
+  },
+  "results": [
+    {
+      "fluid": "pneumaticcraft:diesel",
+      "amount": 4
+    },
+    {
+      "fluid": "pneumaticcraft:lpg",
+      "amount": 2
+    }
+  ]
+}
+```
+* The `input` and `results` fields *must* both be present.
+* The `input` field must have a `type: pneumaticcraft:fluid` field, a `fluid` field, and an `amount` field.
+* The `results` field is a JSON array containing 2 or more fluids
+  * Each array element *must* contain `fluid` and `amount` fields.
+* Multiple Refinery recipes using the same input fluid are acceptable, as long as the number of output fluids differs; in this case, the recipe with the most output fluids (which can actually fit into the Refinery multiblock) takes precedence.
