@@ -48,7 +48,7 @@ Example recipe:
 ```
 
 * All of the `input`, `result` and `program` tags *must* be present.
-* The `input` and `result` fields *must* contain an `item` tag.
+* The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `input` and `result` fields *may* contain a `count` tag; if omitted, the count will be one.
 * The `program` field *must* be one of `laser` or `drill`.
 
@@ -59,7 +59,6 @@ Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_N
 Example recipe:
 ```
 {
-  "type": "pneumaticcraft:explosion_crafting",
   "input": {
     "tag": "forge:ingots/iron"
   },
@@ -69,3 +68,7 @@ Example recipe:
   "loss_rate": 20
 }
 ```
+* All of the `input`, `result` and `loss_rate` tags *must* be present.
+* The `input` and `result` fields *must* contain an `item` OR `tag` field.
+* The `loss_rate` field defines the average number of input items destroyed in the explosion, as a percentage.
+
