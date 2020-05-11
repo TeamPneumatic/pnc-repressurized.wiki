@@ -68,7 +68,35 @@ Example recipe:
   "loss_rate": 20
 }
 ```
-* All of the `input`, `result` and `loss_rate` tags *must* be present.
+* All of the `input`, `result` and `loss_rate` fields *must* be present.
 * The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `loss_rate` field defines the average number of input items destroyed in the explosion, as a percentage.
 
+#### Heat Frame Cooling
+
+Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+
+Example recipe:
+```
+{
+  "input" : {
+    "type": "pneumaticcraft:fluid",
+    "fluid": "pneumaticcraft:plastic"
+  },
+  "result": {
+    "item": "pneumaticcraft:plastic"
+  },
+  "max_temp": 273,
+  "bonus_output": {
+    "multiplier": 0.01,
+    "limit": 0.75
+  }
+}
+```
+* All of the `input`, `result` and `max_temp` fields *must* be present.
+* The `input` field *must* contain an `item` field OR `fluid` field. When a `fluid` field is present, you must also supply a `type` field with a value of `pneumaticcraft:fluid`; this matches fluids in an item container, such as a Bucket or PNC:R Liquid Hopper.
+* The `result` field *must* contain an `item` field, and *may* contain a `count` field.
+* The `max_temp` field defines the temperature in Kelvin below which the cooling process can happen.
+* The `bonus_output` field is optional:
+  * The `multiplier` field defines a chance for bonus output for every degree Kelvin that the actual temperature is below the threshold temperature. In the example above, at an actual temperature of 223K (50K below), there is a 50% chance for a second output item.
+  * The `limit` field defines the maximum possible bonus; In the example above, it is never possible to above a 75% chance for bonus output.
