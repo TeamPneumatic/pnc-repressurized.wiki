@@ -27,6 +27,7 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
 
 #### Assembly System
 
+Example recipe:
 ```
 {
   "input": {
@@ -39,5 +40,10 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
   "program": "laser"
 }
 ```
+
+* All of the `input`, `result` and `program` tags *must* be present.
+* The `input` and `result` fields *must* contain an `item` tag.
+* The `input` and `result` fields *may* contain a `count` tag; if omitted, the count will be one.
+* The `program` field *must* be one of `laser` or `drill`.
 
 #### Explosion Crafting
