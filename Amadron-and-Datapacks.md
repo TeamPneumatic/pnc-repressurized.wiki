@@ -10,7 +10,7 @@ See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resour
 
 ## 1.15.2+
 
-In 1.15.2, the Amadron offers have been further integrated with the vanilla recipe system.
+In 1.15.2, the Amadron offers have been more closely integrated with the vanilla recipe system.
 
 You can add or modify Amadron offers by adding JSON files to your datapack, under `data/<MODID>/recipes/amadron/`.
 
