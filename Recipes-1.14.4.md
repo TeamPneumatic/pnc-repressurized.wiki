@@ -27,7 +27,7 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
 
 #### Assembly System
 
-Path: `data/pneumaticcraft/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
+Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
