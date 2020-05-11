@@ -53,3 +53,19 @@ Example recipe:
 * The `program` field *must* be one of `laser` or `drill`.
 
 #### Explosion Crafting
+
+Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
+
+Example recipe:
+```
+{
+  "type": "pneumaticcraft:explosion_crafting",
+  "input": {
+    "tag": "forge:ingots/iron"
+  },
+  "result": {
+    "item": "pneumaticcraft:ingot_iron_compressed"
+  },
+  "loss_rate": 20
+}
+```
