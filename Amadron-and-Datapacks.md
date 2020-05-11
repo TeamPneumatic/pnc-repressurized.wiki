@@ -15,3 +15,32 @@ In 1.15.2, the Amadron offers have been further integrated with the vanilla reci
 You can add or modify Amadron offers by adding JSON files to your datapack, under `data/<MODID>/recipes/amadron/`.
 
 See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes/amadron for the default Amadron offers added by the mod.
+
+## JSON format
+
+In 1.15.2, the `type` field is mandatory and *must* be `pneumaticcraft:amadron`.  In 1.14.4, it can be omitted.
+
+Example offer:
+```
+{
+  "type": "pneumaticcraft:amadron",
+  "static": true,
+  "input": {
+    "type": "ITEM",
+    "id": "minecraft:emerald",
+    "amount": 8
+  },
+  "output": {
+    "type": "ITEM",
+    "id": "pneumaticcraft:pcb_blueprint",
+    "amount": 1
+  },
+  "level": 0
+}
+```
+
+* The `static` field *must* be present, and may be `true` (offer always appears in the Amadron tablet), or `false` (offer appears at random intervals).
+* The `input` and `output` fields *must* be present, and *must* contain a `type` field which is either `ITEM` or `FLUID`.
+  * The `id` field must be the registry name of an item or fluid, respectively.
+  * The `amount` field is optional and defaults to 1.
+* The `level` field is optional and defaults to 1.  It is ignored when `static` is true.  When `static` is false, it defines the rarity of the trade's appearance; 1 being common, and 5 being very rare.
