@@ -4,18 +4,9 @@ Note: the PNC:R 1.14.4 release is an interim release before 1.15.2 and will not 
 
 As of 1.14.4, PNC:R uses datapacks for all recipes, Amadron trades and block heat properties.  If you're unfamiliar with datapacks, [[read this page|Datapack Overview]].
 
-### Adding Machine Recipes
+### General Notes
 
-* [Assembly System](#assembly-system)
-* [Explosion Crafting](#explosion-crafting)
-* [Heat Frame Cooling](#heat-frame-cooling)
-* [Pressure Chamber](#pressure-chamber)
-* [Refinery](#refinery)
-* [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
-
-#### General Notes
-
-To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
+To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
 * For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
 * For 1.15.2, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes
@@ -26,6 +17,15 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 
 * All vanilla tags: https://minecraft.gamepedia.com/Tag#List_of_tags
 * All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.14.x/src/generated/resources/data/forge/tags
+
+### Adding Machine Recipes
+
+* [Assembly System](#assembly-system)
+* [Explosion Crafting](#explosion-crafting)
+* [Heat Frame Cooling](#heat-frame-cooling)
+* [Pressure Chamber](#pressure-chamber)
+* [Refinery](#refinery)
+* [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
 
 #### Assembly System
 
