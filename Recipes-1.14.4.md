@@ -183,7 +183,60 @@ Example recipe:
 }
 ```
 * The `input` and `results` fields *must* both be present.
-* The `input` field must have a `type: pneumaticcraft:fluid` field, a `fluid` field, and an `amount` field.
+* The `input` field *must* have a `type: pneumaticcraft:fluid` field, a `fluid` OR `tag` field, and an `amount` field.
 * The `results` field is a JSON array containing 2 or more fluids
   * Each array element *must* contain `fluid` and `amount` fields.
 * Multiple Refinery recipes using the same input fluid are acceptable, as long as the number of output fluids differs; in this case, the recipe with the most output fluids (which can actually fit into the Refinery multiblock) takes precedence.
+
+#### Thermopneumatic Processing Plant
+
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/thermopneumatic_processing_plant/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
+(yes, it was shortened in 1.15.2)
+
+Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields are optional fields directly inside the main recipe.
+
+Example recipe (1.14.4):
+```
+{
+  "fluid_input": {
+    "type": "pneumaticcraft:fluid",
+    "tag": "pneumaticcraft:diesel",
+    "amount": 1000
+  },
+  "item_input": {
+    "tag": "forge:dusts/redstone"
+  },
+  "min_temp": 373,
+  "fluid_output": {
+    "fluid": "pneumaticcraft:lubricant",
+    "amount": 1000
+  }
+}
+```
+Example recipe (1.15.2):
+```
+{
+  "fluid_input": {
+    "type": "pneumaticcraft:fluid",
+    "tag": "pneumaticcraft:diesel",
+    "amount": 1000
+  },
+  "item_input": {
+    "tag": "forge:dusts/redstone"
+  },
+  "temperature": {
+    "min_temp": 373
+  }
+  "fluid_output": {
+    "fluid": "pneumaticcraft:lubricant",
+    "amount": 1000
+  }
+}
+```
+* One or both of `item_input` and `fluid_input` *must* be present.
+* One or both of `item_output` and `fluid_output` *must* be present.
+* The `pressure` field *may* be present; if absent, the recipe does not care about the pressure of the Thermo Plant.
+* The `min_temp` field *may* be present; if absent, there's no minimum temperature for the recipe to work.
+* The `max_temp` field *may* be present; if absent, there's no maximum temperature for the recipe to work.
+* The `exothermic` field *may* be present; it's an optional boolean field (default: `false`) which defines whether the recipe uses (false) or produces (true) heat. An exothermic recipe would typically have a defined `max_temp` field.
