@@ -4,6 +4,10 @@ Note: the PNC:R 1.14.4 release is an interim release before 1.15.2 and will not 
 
 As of 1.14.4, PNC:R uses datapacks for all recipes, Amadron trades and block heat properties.  If you're unfamiliar with datapacks, [[read this page|Datapack Overview]].
 
+As of 1.15.2, the recipe system is more closely integrated with Minecraft's vanilla recipe system. Machine recipes are now all loaded (and sync'd to clients) via the vanilla recipe handling code.
+
+One noticeable effect of this is that on dedicated server on 1.14.4, machine recipes don't appear in JEI when the player first logs in (this can be worked around by pressing F3+T).  On 1.15.2, this problem doesn't exist.  The 1.15.2 system, which is more correct, won't be backported to 1.14.4 due to complexity of the changes required.  The 1.14.4 system is flawed but workable.
+
 ### General Notes
 
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
