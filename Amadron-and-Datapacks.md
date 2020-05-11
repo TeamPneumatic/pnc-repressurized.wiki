@@ -43,9 +43,11 @@ Example offer:
 * The `input` and `output` fields *must* be present, and *must* contain a `type` field which is either `ITEM` or `FLUID`.
   * The `id` field must be the registry name of an item or fluid, respectively.
   * The `amount` field is optional and defaults to 1.
-* The `level` field is optional and defaults to 1.  It is ignored when `static` is true.  When `static` is false, it defines the rarity of the trade's appearance; 1 being common, and 5 being very rare.
+* The `level` field *may* be present and defaults to 1 if omitted.  It is ignored when `static` is true (you may also see a `level: 0` in this case).  When `static` is false, the level defines the rarity of the trade's appearance; 1 being common, and 5 being very rare.
 
-Non-static trades are randomly chosen from the available list of all trade once per Minecraft day (by default).  By default, 20 trades are chosen.  Both the reshuffle time and the number of periodic trades are configurable in mod config; see the `Amadron` section in `config/pneumaticcraft-common.toml`.
+20 (by default) non-static trades are randomly chosen from the available list of all trades once per Minecraft day (by default).  The level of each trade is a weighted random, according to the table below.
+
+* Both the reshuffle time and the number of periodic trades are configurable in mod config; see the `Amadron` section in `config/pneumaticcraft-common.toml`.
 
 Level rarities table:
 * 1: 50%
