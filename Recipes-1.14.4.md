@@ -25,6 +25,13 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
 
 ### Adding Machine Recipes
 
+* [Assembly System](#assembly-system)
+* [Explosion Crafting](#explosion-crafting)
+* [Heat Frame Crafting](#heat-frame-crafting)
+* [Pressure Chamber](#pressure-chamber)
+* [Refinery](#refinery)
+* [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
+
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
 See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
