@@ -197,7 +197,7 @@ Example recipe:
 ```
 * The `input` and `results` fields *must* both be present.
 * The `input` field *must* have a `type: pneumaticcraft:fluid` field, a `fluid` OR `tag` field, and an `amount` field.
-* The `results` field is a JSON array containing 2 or more fluids
+* The `results` field is a JSON array containing 2, 3, or 4 fluids
   * Each array element *must* contain `fluid` and `amount` fields.
 * Multiple Refinery recipes using the same input fluid are acceptable, as long as the number of output fluids differs; in this case, the recipe with the most output fluids (which can actually fit into the Refinery multiblock) takes precedence.
 
