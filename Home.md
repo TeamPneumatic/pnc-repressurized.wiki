@@ -12,3 +12,9 @@ PNC:R's recipe customisation has changed several times during the course of its 
 As of 1.14.4, the Amadron system has moved to (mostly) using datapacks.
 
 * [[Amadron and Datapacks]]
+
+## Block Heat Properties
+
+As of 1.14.4, all custom block heat properties can be defined in a datapack.
+
+* [[Block Heat Properties]]
