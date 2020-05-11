@@ -2,6 +2,7 @@
 
 Note: the PNC:R 1.14.4 release is an interim release before 1.15.2 and will not be receiving any further new features (although much has already been added since 1.12.2).  However, the intention is to make this release as stable as possible so it can be used in modpacks with confidence.
 
+As of 1.14.4, PNC:R uses datapacks for all recipes, Amadron trades and block heat properties.  If you're unfamiliar with datapacks, [[read this page|Datapacks]].
 
 ### Adding Machine Recipes
 
