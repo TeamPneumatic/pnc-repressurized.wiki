@@ -44,7 +44,12 @@ or this for 1.15.2:
 
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
-See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
+* For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
+* For 1.15.2, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes
+
+For *all* recipe types, the `type` field is mandatory in 1.15.2 and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field can be ommitted in 1.14.4.
+
+All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag for more information on the tag system.  It is basically a replacement for the old Ore Dictionary used in 1.12.2.
 
 #### Assembly System
 
@@ -54,6 +59,7 @@ See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resour
 Example recipe:
 ```
 {
+  "type": "pneumaticcraft:assembly_laser"
   "input": {
     "tag": "forge:storage_blocks/quartz"
   },
@@ -65,6 +71,7 @@ Example recipe:
 }
 ```
 
+* In 1.15.2, the `type` field *must* be one of `pneumaticcraft:assembly_laser` or `pneumaticcraft:assembly_drill`
 * All of the `input`, `result` and `program` tags *must* be present.
 * The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `input` and `result` fields *may* contain a `count` tag; if omitted, the count will be one.
@@ -78,6 +85,7 @@ Example recipe:
 Example recipe:
 ```
 {
+  "type": "pneumaticcraft:explosion_crafting",
   "input": {
     "tag": "forge:ingots/iron"
   },
@@ -99,6 +107,7 @@ Example recipe:
 Example recipe:
 ```
 {
+  "type": "pneumaticcraft:heat_frame_cooling",
   "input" : {
     "type": "pneumaticcraft:fluid",
     "fluid": "pneumaticcraft:plastic"
@@ -130,6 +139,7 @@ Example recipe:
 
 ```
 {
+  "type": "pneumaticcraft:pressure_chamber",
   "inputs": [
     {
       "type": "pneumaticcraft:stacked_item",
@@ -165,6 +175,7 @@ Example recipe:
 Example recipe:
 ```
 {
+  "type": "pneumaticcraft:refinery",
   "input": {
     "type": "pneumaticcraft:fluid",
     "tag": "forge:oil",
@@ -199,6 +210,7 @@ Note that the `temperature` field was introduced in 1.15.2; it's an optional fie
 Example recipe (1.14.4):
 ```
 {
+  "type": "pneumaticcraft:thermo_plant",
   "fluid_input": {
     "type": "pneumaticcraft:fluid",
     "tag": "pneumaticcraft:diesel",
@@ -236,6 +248,7 @@ Example recipe (1.15.2):
 ```
 * One or both of `item_input` and `fluid_input` *must* be present.
 * One or both of `item_output` and `fluid_output` *must* be present.
+* Fluid inputs *must* have the `type: pneumaticcraft:fluid` field.
 * The `pressure` field *may* be present; if absent, the recipe does not care about the pressure of the Thermo Plant.
 * The `min_temp` field *may* be present; if absent, there's no minimum temperature for the recipe to work.
 * The `max_temp` field *may* be present; if absent, there's no maximum temperature for the recipe to work.
