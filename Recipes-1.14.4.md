@@ -42,6 +42,8 @@ or this for 1.15.2:
 * [Refinery](#refinery)
 * [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
 
+#### General Notes
+
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
 * For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
