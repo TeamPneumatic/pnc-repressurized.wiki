@@ -13,7 +13,7 @@ To customise recipes, create yourself a datapack:
 * On dedicated server, the pack will be in `<SERVER_ROOT>/world/datapacks/<PACK_NAME>/` 
 * On single player, the pack will be in `<MINECRAFT_DIR>/saves/<WORLD_NAME>/datapacks/<PACK_NAME>/`
 
-In both cases, the datapack folder should contain a `pack.mcmeta` file that looks like this:
+In both cases, the datapack folder should contain a `pack.mcmeta` file that looks like this for 1.14.4:
 ```
 {
     "pack": {
@@ -22,6 +22,16 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
     }
 }
 ```
+or this for 1.15.2:
+```
+{
+    "pack": {
+        "pack_format": 5,
+        "description": "Any text you like can go here"
+    }
+}
+```
+
 
 ### Adding Machine Recipes
 
@@ -38,7 +48,8 @@ See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resour
 
 #### Assembly System
 
-Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -61,7 +72,8 @@ Example recipe:
 
 #### Explosion Crafting
 
-Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
+1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
+1.15.2 path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
