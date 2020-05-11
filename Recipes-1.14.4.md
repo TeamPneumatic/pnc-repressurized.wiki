@@ -94,9 +94,45 @@ Example recipe:
 }
 ```
 * All of the `input`, `result` and `max_temp` fields *must* be present.
-* The `input` field *must* contain an `item` field OR `fluid` field. When a `fluid` field is present, you must also supply a `type` field with a value of `pneumaticcraft:fluid`; this matches fluids in an item container, such as a Bucket or PNC:R Liquid Hopper.
+* The `input` field *must* contain an `item` field OR `fluid` field. When a `fluid` field is used, you *must* also supply a `type` field with a value of `pneumaticcraft:fluid`; this custom ingredient matches fluids in an item container, such as a Bucket or PNC:R Liquid Hopper.
 * The `result` field *must* contain an `item` field, and *may* contain a `count` field.
 * The `max_temp` field defines the temperature in Kelvin below which the cooling process can happen.
 * The `bonus_output` field is optional:
   * The `multiplier` field defines a chance for bonus output for every degree Kelvin that the actual temperature is below the threshold temperature. In the example above, at an actual temperature of 223K (50K below), there is a 50 x 0.01 = 0.5 = 50% chance for a second output item.
   * The `limit` field defines the maximum possible bonus; In the example above, it is never possible to above a 75% chance for bonus output.
+
+#### Pressure Chamber
+
+Path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
+
+Example recipe:
+
+```
+{
+  "inputs": [
+    {
+      "type": "pneumaticcraft:stacked_item",
+      "tag": "forge:nuggets/gold",
+      "count": 2
+    },
+    {
+      "tag": "forge:slimeballs"
+    },
+    {
+      "item": "pneumaticcraft:plastic"
+    }
+  ],
+  "pressure": 1.0,
+  "results": [
+    {
+      "item": "pneumaticcraft:capacitor"
+    }
+  ]
+}
+```
+* All of the `inputs`, `results` and `pressure` fields *must* be present.
+* The `inputs` and `results` fields are both JSON arrays containing one or more input or resulting items.
+* All `inputs` ingredients are items, but you can use the custom `pneumaticcraft:stacked_item` ingredient type if you want to require multiples of an input ingredient with the `count` field (the default `minecraft:item` ingredient type does not support this).
+* Each input ingredient *must* have an `item` OR `tag` field.
+* Each `results` field *must* have an `item` field and *may* have a `count` field (defaults to 1 if ommitted).
+* The `pressure` field defines the minimum pressure for the crafting operation to happen. If this is < 0, then the pressure chamber's pressure must be *lower* than the recipe's pressure; it is the absolute value that is considered.
