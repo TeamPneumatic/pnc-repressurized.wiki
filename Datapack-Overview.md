@@ -10,6 +10,8 @@ To customise recipes, create yourself a datapack:
 * On dedicated server, the pack will be in `<SERVER_ROOT>/world/datapacks/<PACK_NAME>/` 
 * On single player, the pack will be in `<MINECRAFT_DIR>/saves/<WORLD_NAME>/datapacks/<PACK_NAME>/`
 
+`PACK_NAME` can be whatever you choose; you can add multiple datapacks too, if you want.
+
 In both cases, the datapack folder should contain a `pack.mcmeta` file that looks like this for 1.14.4:
 ```
 {
