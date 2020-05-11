@@ -45,7 +45,7 @@ Example offer:
   * The `amount` field is optional and defaults to 1.
 * The `level` field is optional and defaults to 1.  It is ignored when `static` is true.  When `static` is false, it defines the rarity of the trade's appearance; 1 being common, and 5 being very rare.
 
-Non-static trades are randomly chosen from the available list of all trade once per Minecraft day (by default).  By default, 20 trades are chosen.  Both the reshuffle time and the number of periodic trades are configurable in mod config.
+Non-static trades are randomly chosen from the available list of all trade once per Minecraft day (by default).  By default, 20 trades are chosen.  Both the reshuffle time and the number of periodic trades are configurable in mod config; see the `Amadron` section in `config/pneumaticcraft-common.toml`.
 
 Level rarities table:
 * 1: 50%
