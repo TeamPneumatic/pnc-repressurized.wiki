@@ -4,7 +4,7 @@ Note: the 1.14.4 release is an interim release before 1.15.2 and will not be rec
 
 ## Datapacks
 
-The 1.14.4 release has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]].  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
+The 1.14.4 release has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]] for all recipe customisation, as well as for Amadron trades and block heat properties (e.g. the definitions that make Magma blocks able to fuel a Refinery).  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
 
 ### Creating a datapack
 
@@ -23,6 +23,21 @@ In both cases, the datapack folder should contain a `pack.mcmeta` file that look
 }
 ```
 
-### Adding recipes
+### Adding Machine Recipes
 
+#### Assembly System
 
+```
+{
+  "input": {
+    "tag": "forge:storage_blocks/quartz"
+  },
+  "result": {
+    "item": "pneumaticcraft:aphorism_tile",
+    "count": 4
+  },
+  "program": "laser"
+}
+```
+
+#### Explosion Crafting
