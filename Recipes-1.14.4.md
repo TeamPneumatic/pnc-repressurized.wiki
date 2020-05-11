@@ -1,0 +1,12 @@
+# Custom PNC:R Recipes in 1.14.4 release
+
+Note: the 1.14.4 release is an interim release before 1.15.2 and will not be receiving any further new features (although much has been added since 1.12.2).  However, the intention is to make this release as stable as possible so it can be used in modpacks with confidence.
+
+## Datapacks
+
+The 1.14.4 release has moved to using [[Datapacks|https://minecraft.gamepedia.com/Data_pack]].  You will need to be familiar with how datapacks in Minecraft 1.13+ work to carry out any customisation, and the linked document is required reading.
+
+To customise recipes, create yourself a datapack:
+
+* On dedicated server, the pack will be in `<SERVER_ROOT>/world/datapacks/<PACK_NAME>/` 
+* On single player, the pack will be in `<MINECRAFT_DIR>/saves/<WORLD_NAME>/datapacks/<PACK_NAME>/`
