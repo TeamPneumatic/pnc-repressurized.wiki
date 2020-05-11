@@ -44,3 +44,19 @@ Example offer:
   * The `id` field must be the registry name of an item or fluid, respectively.
   * The `amount` field is optional and defaults to 1.
 * The `level` field is optional and defaults to 1.  It is ignored when `static` is true.  When `static` is false, it defines the rarity of the trade's appearance; 1 being common, and 5 being very rare.
+
+Non-static trades are randomly chosen from the available list of all trade once per Minecraft day (by default).  By default, 20 trades are chosen.  Both the reshuffle time and the number of periodic trades are configurable in mod config.
+
+Level rarities table:
+* 1: 50%
+* 2: 25%
+* 3: 15%
+* 4: 7%
+* 5: 3%
+
+## Non-Datapack Offers
+
+There are two other types of offer which do not come from the datapack:
+
+* Villager trades.  PNC:R will scan all villager trades at startup and add non-static offers for each trade it finds.  The offer `level` is taken from the villager trade level, so level 5 villager trades can appear at random, but very rarely.
+* Player <-> Player trades.  These are added by players via the Amadron Tablet GUI.  Such offers are stored separately, under `config/pneumaticcraft/AmadronPlayerOffers.cfg`, which is also a JSON file. Offers in this file are in a format similar to the above, but have several extra fields needed for tracking these trades.  In general, you should not directly edit this file.  If you need to, stop the server first, then edit the file, then restart the server.
