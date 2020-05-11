@@ -8,7 +8,7 @@ As of 1.14.4, PNC:R uses datapacks for all recipes, Amadron trades and block hea
 
 * [Assembly System](#assembly-system)
 * [Explosion Crafting](#explosion-crafting)
-* [Heat Frame Crafting](#heat-frame-crafting)
+* [Heat Frame Cooling](#heat-frame-cooling)
 * [Pressure Chamber](#pressure-chamber)
 * [Refinery](#refinery)
 * [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
