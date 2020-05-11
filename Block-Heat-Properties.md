@@ -1,0 +1,15 @@
+# Block Heat Properties
+
+under construction
+
+```
+{
+  "block": "minecraft:magma_block",
+  "temperature": 1300,
+  "thermalResistance": 500,
+  "transformCold": {
+    "block": "minecraft:netherrack"
+  },
+  "heatCapacity": 2500
+}
+```
