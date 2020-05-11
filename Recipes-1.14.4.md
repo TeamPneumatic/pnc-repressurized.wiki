@@ -48,8 +48,8 @@ See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resour
 
 #### Assembly System
 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -72,8 +72,8 @@ Example recipe:
 
 #### Explosion Crafting
 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -93,8 +93,8 @@ Example recipe:
 
 #### Heat Frame Cooling
 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -123,8 +123,8 @@ Example recipe:
 
 #### Pressure Chamber
 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/pressure_chamber/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/pressure_chamber/<RECIPE_NAME>.json`
 
 Example recipe:
 
@@ -159,8 +159,8 @@ Example recipe:
 * The `pressure` field defines the minimum pressure for the crafting operation to happen. If this is < 0, then the pressure chamber's pressure must be *lower* than the recipe's pressure; it is the absolute value that is considered.
 
 #### Refinery 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/refinery/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/refinery/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -190,8 +190,8 @@ Example recipe:
 
 #### Thermopneumatic Processing Plant
 
-1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/thermopneumatic_processing_plant/<RECIPE_NAME>.json`
-1.15.2 path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
+* 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/thermopneumatic_processing_plant/<RECIPE_NAME>.json`
+* 1.15.2 path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
 (yes, it was shortened in 1.15.2)
 
 Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields are optional fields directly inside the main recipe.
