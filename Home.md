@@ -1,5 +1,11 @@
 # PneumaticCraft: Repressurized
 
+## Custom Recipes
+
+* For [[1.12.2|Recipes-1.12.2]]
+* For 1.14.4
+* For 1.15.2+
+
 ## CraftTweaker Support (1.12.2)
 Thanks https://github.com/Zixxl for getting CraftTweaker integrated!
 
