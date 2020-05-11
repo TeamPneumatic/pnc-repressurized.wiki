@@ -11,4 +11,4 @@ PNC:R's recipe customisation has changed several times during the course of its 
 
 As of 1.14.4, the Amadron system has moved to (mostly) using datapacks.
 
-* [Amadron and Datapacks]
+* [[Amadron and Datapacks]]
