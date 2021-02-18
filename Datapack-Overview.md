@@ -34,7 +34,7 @@ and for 1.16.x:
 ```
 {
     "pack": {
-        "description": "PneumaticCraft: Repressurized resources",
+        "description": "Any text you like can go here",
         "pack_format": 6
     }
 }
