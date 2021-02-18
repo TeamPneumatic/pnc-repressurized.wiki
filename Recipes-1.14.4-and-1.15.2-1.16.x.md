@@ -4,18 +4,18 @@ Note: the PNC:R 1.14.4 release is an interim release before 1.15.2 and will not 
 
 As of 1.14.4, PNC:R uses datapacks for all recipes, Amadron trades and block heat properties.  If you're unfamiliar with datapacks, [[read this page|Datapack Overview]].
 
-As of 1.15.2, the recipe system is more closely integrated with Minecraft's vanilla recipe system. Machine recipes are now all loaded (and sync'd to clients) via the vanilla recipe handling code.
+As of 1.15.2/1.16.x and onward, the recipe system is more closely integrated with Minecraft's vanilla recipe system. Machine recipes are now all loaded (and sync'd to clients) via the vanilla recipe handling code.
 
-One noticeable effect of this is that on dedicated server on 1.14.4, machine recipes don't appear in JEI when the player first logs in (this can be worked around by pressing F3+T).  On 1.15.2, this problem doesn't exist.  The 1.15.2 system, which is more correct, won't be backported to 1.14.4 due to complexity of the changes required.  The 1.14.4 system is flawed but workable.
+One noticeable effect of this is that on dedicated server on 1.14.4, machine recipes don't appear in JEI when the player first logs in (this can be worked around by pressing F3+T).  On 1.15.2+, this problem doesn't exist.  The 1.15.2+ system, which is more correct, won't be backported to 1.14.4 due to complexity of the changes required.  The 1.14.4 system is flawed but workable.
 
 ### General Notes
 
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
 * For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
-* For 1.15.2, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes
+* For 1.15.2+, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes
 
-For *all* recipe types, the `type` field is mandatory in 1.15.2 and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field isn't needed in 1.14.4 (but it's not an error to have it).
+For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field isn't needed in 1.14.4 (but it's not an error to have it).
 
 All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag and https://mcforge.readthedocs.io/en/latest/utilities/tags/ for more information on the tag system.  It is basically a replacement for the old Ore Dictionary used in 1.12.2.
 
@@ -34,7 +34,7 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 #### Assembly System
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/assembly/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -60,7 +60,7 @@ Example recipe:
 #### Explosion Crafting
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -82,7 +82,7 @@ Example recipe:
 #### Heat Frame Cooling
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -113,7 +113,7 @@ Example recipe:
 #### Pressure Chamber
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/pressure_chamber/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/pressure_chamber/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/pressure_chamber/<RECIPE_NAME>.json`
 
 Example recipe:
 
@@ -150,7 +150,7 @@ Example recipe:
 
 #### Refinery 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/refinery/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
 
 Example recipe:
 ```
@@ -182,7 +182,7 @@ Example recipe:
 #### Thermopneumatic Processing Plant
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/thermopneumatic_processing_plant/<RECIPE_NAME>.json`
-* 1.15.2 path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
+* 1.15.2+ path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
 (yes, it was shortened in 1.15.2)
 
 Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields are optional fields directly inside the main recipe.
@@ -206,7 +206,7 @@ Example recipe (1.14.4):
   }
 }
 ```
-Example recipe (1.15.2):
+Example recipe (1.15.2+):
 ```
 {
   "fluid_input": {
