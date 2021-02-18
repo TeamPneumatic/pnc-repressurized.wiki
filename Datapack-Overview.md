@@ -30,3 +30,12 @@ or this for 1.15.2:
     }
 }
 ```
+and for 1.16.x:
+```
+{
+    "pack": {
+        "description": "PneumaticCraft: Repressurized resources",
+        "pack_format": 6
+    }
+}
+```
