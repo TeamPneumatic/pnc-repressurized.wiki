@@ -56,7 +56,23 @@ Level rarities table:
 * 4: 7%
 * 5: 3%
 
-## Location Filtering
+### Item NBT
+
+Custom NBT data for input and output items is supported. Use the [standard Minecraft SNBT syntax](https://minecraft.fandom.com/wiki/NBT_format#Conversion_from_SNBT) for specifying NBT, e.g. this excerpt from an offer defines an Enchanted Book with Fortune III:
+
+```json
+"output": {
+        "type": "ITEM",
+        "id": "minecraft:enchanted_book",
+        "amount": 1,
+        "nbt": "{StoredEnchantments:[{lvl:3s,id:\"minecraft:fortune\"}]}"
+},
+```
+You may have to escape any embedded quote marks (") in the NBT data, since it's in turn being embedded in a JSON string.
+
+If in doubt about syntax, it may be useful to add the item of interest as a player offer in a test world, and view the resulting saved offer in `saves/<world-name>/pneumaticcraft/AmadronPlayerOffers.cfg`.
+
+### Location Filtering
 
 This is a feature only supported in 1.16.5 (2.14.3 and later).  Offers can be limited by the location of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category.
 
