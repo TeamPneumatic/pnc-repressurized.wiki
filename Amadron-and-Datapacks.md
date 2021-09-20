@@ -105,7 +105,7 @@ Example whitelisted offer - trading diamonds for lava, but only if the player is
 * You can specify "whitelist" or "blacklist" 
 * At least one of "dimensions" and "biome_categories" must be specified
 * Dimensions and biomes are combined with either "and" or "or", with the obvious meaning
-* If you only specify one of dimensions or biome categories, then the logical operator doesn't matter
+* If you only specify one of "dimensions" or "biome categories", then the logical operator doesn't matter
 * A valid list of biome categories can be found [on the official Minecraft Wiki](https://minecraft.fandom.com/wiki/Biome/JSON_format) (see the **category** tag)
 
 The Amadron Tablet GUI will show an icon and extra tooltip data for offers which are location-limited in this way.
