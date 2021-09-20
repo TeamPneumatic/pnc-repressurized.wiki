@@ -10,18 +10,18 @@ See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resour
 
 ## 1.15.2+
 
-In 1.15.2, the Amadron offers have been more closely integrated with the vanilla recipe system.
+In 1.15.2 and onward, the Amadron offers have been more closely integrated with the vanilla recipe system.
 
 You can add or modify Amadron offers by adding JSON files to your datapack, under `data/<MODID>/recipes/amadron/`.
 
-See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes/amadron for the default Amadron offers added by the mod.
+See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.16.5/src/generated/resources/data/pneumaticcraft/recipes/amadron for the default Amadron offers added by the mod.
 
 ## JSON format
 
-In 1.15.2, the `type` field is mandatory and *must* be `pneumaticcraft:amadron`.  In 1.14.4, it can be omitted.
+In 1.15.2+, the `type` field is mandatory and *must* be `pneumaticcraft:amadron`.  In 1.14.4, it can be omitted.
 
 Example offer:
-```
+```json
 {
   "type": "pneumaticcraft:amadron",
   "static": true,
@@ -55,6 +55,38 @@ Level rarities table:
 * 3: 15%
 * 4: 7%
 * 5: 3%
+
+## Location Filtering
+
+This is a feature only supported in 1.16.5 (2.14.3 and later).  Offers can be limited by the location of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category.
+
+Example whitelisted offer - trading diamonds for lava, but only if the player is in a "river" biome AND in the overworld:
+```json
+{
+  "type": "pneumaticcraft:amadron",
+  "static": true,
+  "input": {
+    "type": "ITEM",
+    "id": "minecraft:diamond",
+    "amount": 1
+  },
+  "output": {
+    "type": "FLUID",
+    "id": "minecraft:lava",
+    "amount": 1000
+  },
+  "level": 0,
+  "maxStock": 5,
+  "whitelist": {
+     "and": {
+        "dimensions": [ "minecraft:overworld" ],
+        "biome_categories": [ "river" ]
+     }
+  }
+}
+```
+
+The Amadron Tablet GUI will show an icon and extra tooltip data for offers which are location-limited in this way.
 
 ## Non-Datapack Offers
 
