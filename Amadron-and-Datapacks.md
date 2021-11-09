@@ -74,7 +74,7 @@ If in doubt about syntax, it may be useful to add the item of interest as a play
 
 ### Player Filtering
 
-This is a feature only supported in 1.16.5 (2.14.3 and later).  Offers can be limited by the location of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category.
+This is a feature only supported in 1.16.5 (2.14.3 and later).  Offers can be limited by properties of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category by default, and potentially by other properties too...
 
 _Coming in next release: filtering by a player's gamestages (if [Gamestages](https://www.curseforge.com/minecraft/mc-mods/game-stages) is present)_
 
@@ -106,10 +106,10 @@ Example whitelisted offer - trading diamonds for lava, but only if the player is
 
 * You can specify "whitelist" or "blacklist" 
 * At least one of "dimensions" and "biome_categories" must be specified
-* Dimensions and biomes are combined with either "and" or "or", with the obvious meaning
-* If you only specify one of "dimensions" or "biome categories", then the logical operator doesn't matter
+* Keys (e.g. "dimenions" and "biome_categories") are combined with either "and" or "or", with the obvious meaning
+* If you only specify one of "dimensions" or "biome_categories", then the logical operator doesn't matter
 * A valid list of biome categories can be found [on the official Minecraft Wiki](https://minecraft.fandom.com/wiki/Biome/JSON_format) (see the **category** tag)
-* As of 2.15.0, custom matchers can be registered via API.  Builtin matchers are "dimensions", "biomes", and (if Gamestages is installed) "gamestages".  Matcher names are resource locations, e.g. "pneumaticcraft:dimensions", but if the namespace is omitted, "pneumaticcraft" is the default, so a plain "dimensions" will also work.
+* As of 2.14.5 (unreleased at time of writing), custom matchers can be registered via API.  Builtin matchers are "dimensions", "biome_categories", and (if Gamestages is installed) "gamestages".  Matcher names are resource locations, e.g. "pneumaticcraft:dimensions", but if the namespace is omitted, "pneumaticcraft" is the default, so a plain "dimensions" will also work, as in the example above.
 
 The Amadron Tablet GUI will show an icon and extra tooltip data for offers which are location-limited in this way.
 
