@@ -18,3 +18,9 @@ As of 1.14.4, the Amadron system has moved to (mostly) using datapacks.
 As of 1.14.4, all custom block heat properties can be defined in a datapack.
 
 * [[Block Heat Properties]]
+
+## Mod Integrations
+
+A list of all the mods with which PNC:R has native integration, what features are added, and how to configure/disable those features.
+
+* [[Mod Integrations]]
