@@ -40,6 +40,7 @@
 * The External Heater can supply heat to PNC:R's heat system
   * This can be configured and/or disabled in config: see `ie_external_heater_r_fper_tick` and `ie_external_heater_heat_per_rf`
 * Pneumatic Armor and Drones: Security Upgrade protects from Immersive Engineering electrical damage (at the cost of air)
+* IE Biodiesel is fluid-tagged along with PNC:R Biodiesel and works exactly the same in a Liquid Compressor
 
 ## JEI
 
@@ -51,6 +52,7 @@
   * This can be configured and/or disabled in config: `mek_thermal_resistance_factor` and `mek_thermal_conversion_efficiency`
 * Pneumatic Armor has a Radiation Shielding Upgrade, which protects from Mekanism radiation (note: default recipe requires Mekanism radiation shielding modules to craft)
 * Harvesting Drones can use Mekanism Paxels
+* Mekanism fuels (Liquid Hydrogen and Ethylene) work in the Liquid Compressor and Kerosene lamp (configurable via datapack - recipe type is `pneumaticcraft:fuel_quality`)
 
 ## Patchouli
 
