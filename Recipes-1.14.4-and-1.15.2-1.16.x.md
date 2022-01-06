@@ -185,11 +185,12 @@ Example recipe:
 * 1.15.2+ path: `data/<MOD_ID>/recipes/thermo_plant/<RECIPE_NAME>.json`
 (yes, it was shortened in 1.15.2)
 
-Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields are optional fields directly inside the main recipe.
+Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields were optional fields directly inside the main recipe.
 
 Example recipe (1.15.2+):
 ```json
 {
+  "type": "pneumaticcraft:thermo_plant",
   "fluid_input": {
     "type": "pneumaticcraft:fluid",
     "tag": "pneumaticcraft:diesel",
