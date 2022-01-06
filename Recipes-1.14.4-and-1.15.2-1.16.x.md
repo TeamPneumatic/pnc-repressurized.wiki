@@ -13,7 +13,7 @@ One noticeable effect of this is that on dedicated server on 1.14.4, machine rec
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
 
 * For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
-* For 1.15.2+, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.15/src/generated/resources/data/pneumaticcraft/recipes
+* For 1.16.5, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.16.5/src/generated/resources/data/pneumaticcraft/recipes
 
 For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field isn't needed in 1.14.4 (but it's not an error to have it).
 
