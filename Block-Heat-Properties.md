@@ -18,4 +18,5 @@ An example (default) heat properties entry, for Magma Blocks:
     "block": "minecraft:netherrack"
   },
   "heatCapacity": 10000
-}```
+}
+```
