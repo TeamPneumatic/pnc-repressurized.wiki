@@ -37,7 +37,7 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 * 1.15.2+ path: `data/<MOD_ID>/recipes/assembly/<RECIPE_NAME>.json`
 
 Example recipe:
-```
+```json
 {
   "type": "pneumaticcraft:assembly_laser"
   "input": {
@@ -63,7 +63,7 @@ Example recipe:
 * 1.15.2+ path: `data/<MOD_ID>/recipes/explosion_crafting/<RECIPE_NAME>.json`
 
 Example recipe:
-```
+```json
 {
   "type": "pneumaticcraft:explosion_crafting",
   "input": {
@@ -85,7 +85,7 @@ Example recipe:
 * 1.15.2+ path: `data/<MOD_ID>/recipes/heat_frame_cooling/<RECIPE_NAME>.json`
 
 Example recipe:
-```
+```json
 {
   "type": "pneumaticcraft:heat_frame_cooling",
   "input" : {
@@ -117,7 +117,7 @@ Example recipe:
 
 Example recipe:
 
-```
+```json
 {
   "type": "pneumaticcraft:pressure_chamber",
   "inputs": [
@@ -153,7 +153,7 @@ Example recipe:
 * 1.15.2+ path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
 
 Example recipe:
-```
+```json
 {
   "type": "pneumaticcraft:refinery",
   "input": {
@@ -187,27 +187,8 @@ Example recipe:
 
 Note that the `temperature` field was introduced in 1.15.2; it's an optional field which (if present) must contain at least one of `min_temp` and `max_temp`.  In 1.14.4, the `min_temp` and `max_temp` fields are optional fields directly inside the main recipe.
 
-Example recipe (1.14.4):
-```
-{
-  "type": "pneumaticcraft:thermo_plant",
-  "fluid_input": {
-    "type": "pneumaticcraft:fluid",
-    "tag": "pneumaticcraft:diesel",
-    "amount": 1000
-  },
-  "item_input": {
-    "tag": "forge:dusts/redstone"
-  },
-  "min_temp": 373,
-  "fluid_output": {
-    "fluid": "pneumaticcraft:lubricant",
-    "amount": 1000
-  }
-}
-```
 Example recipe (1.15.2+):
-```
+```json
 {
   "fluid_input": {
     "type": "pneumaticcraft:fluid",
