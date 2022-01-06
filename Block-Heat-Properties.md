@@ -29,9 +29,9 @@ An example (default) heat properties entry, for Campfires:
 * The `statePredicate` field is optional, and limits the test to only specific blockstates
   * In the example above, the Campfire must be lit (`lit=true`) to qualify as a hot block
 * The `temperature` field is mandatory for _blocks_, but optional for _fluids_ (since fluids have a default temperature already, e.g. Lava is 1300K and Water is 300K
-* The `thermalResistance` field is optional, and defaults to values defined in the mod config (*Heat* section)
-  * For blocks, see `blockThermalResistance`
-  * For fluids, see `fluidThermalResistance`
-* The `transformCold`, `transformHot`, `transformColdFlowing` & `transformHotFlowing` fields are all optional. These control whether the block or fluid will transform into a new block or fluid when too much heat is added or removed.
-  * The values of these fields is a blockstate definition, in string form. Blockstate definitions are the block's registry name, optionally including one or more blockstate property values. E.g. in the example above, a lit Campfire transforms to an unlit Campfire (`lit=false`) when too much heat is removed.
+* The `thermalResistance` field is optional, and defaults to values defined in the mod config (*Heat* section). Thermal resistance limits the transfer rate of heat between neighbouring blocks; the higher the resistance, the slower heat transfers.
+  * For blocks, see `blockThermalResistance` in mod config.
+  * For fluids, see `fluidThermalResistance` in mod config.
+* The `transformCold`, `transformHot`, `transformColdFlowing` & `transformHotFlowing` fields are all optional; these control whether the block or fluid will transform into a new block or fluid when too much heat is added or removed.
+  * The value of these fields is a _blockstate definition_, in string form. Blockstate definitions are the block's registry name, optionally including one or more blockstate property values. E.g. in the example above, a lit Campfire transforms to an unlit Campfire (`lit=false`) when too much heat is removed.
   * `transformColdFlowing` & `transformHotFlowing` apply only to liquids, and are used to transform the flowing version of a liquid. E.g. Lava source blocks transform to Obsidian, but flowing blocks transform to Cobblestone.
