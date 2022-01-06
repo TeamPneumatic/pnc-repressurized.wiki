@@ -6,17 +6,32 @@ Additionally, _block transforms_ can be defined; when too much heat is added or 
 
 It's also important to note that such blocks don't directly exchange heat with each other since they have no heat logic of their own. To force heat exchange, a ticking PneumaticCraft tile entity with heat logic must be placed between them, e.g. a Heat Pipe.
 
-An example (default) heat properties entry, for Magma Blocks:
+An example (default) heat properties entry, for Campfires:
 
 ```json
 {
   "type": "pneumaticcraft:heat_properties",
-  "block": "minecraft:magma_block",
-  "temperature": 1300,
-  "thermalResistance": 500,
-  "transformCold": {
-    "block": "minecraft:netherrack"
+  "block": "minecraft:campfire",
+  "statePredicate": {
+    "lit": "true"
   },
-  "heatCapacity": 10000
+  "temperature": 1700,
+  "thermalResistance": 5000,
+  "heatCapacity": 10000,
+  "transformCold": {
+    "block": "minecraft:campfire[lit=false]"
+  }
 }
 ```
+
+* The `type` field must be present and always be `pneumaticcraft:heat_properties`
+* One of (but not both) `block` and `fluid` fields must be present, and are the registry name of the block or fluid respectively
+* The `statePredicate` field is optional, and limits the test to only specific blockstates
+  * In the example above, the Campfire must be lit (`lit=true`) to qualify as a hot block
+* The `temperature` field is mandatory for _blocks_, but optional for _fluids_ (since fluids have a default temperature already, e.g. Lava is 1300K and Water is 300K
+* The `thermalResistance` field is optional, and defaults to values defined in the mod config (*Heat* section)
+  * For blocks, see `blockThermalResistance`
+  * For fluids, see `fluidThermalResistance`
+* The `transformCold`, `transformHot`, `transformColdFlowing` & `transformHotFlowing` fields are all optional. These control whether the block or fluid will transform into a new block or fluid when too much heat is added or removed.
+  * The values of these fields is a blockstate definition, in string form. Blockstate definitions are the block's registry name, optionally including one or more blockstate property values. E.g. in the example above, a lit Campfire transforms to an unlit Campfire (`lit=false`) when too much heat is removed.
+  * `transformColdFlowing` & `transformHotFlowing` apply only to liquids, and are used to transform the flowing version of a liquid. E.g. Lava source blocks transform to Obsidian, but flowing blocks transform to Cobblestone.
