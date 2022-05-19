@@ -8,6 +8,8 @@ As of 1.15.2 and onward, the recipe system is more closely integrated with Minec
 
 One noticeable effect of this is that on dedicated server on 1.14.4, machine recipes don't appear in JEI when the player first logs in (this can be worked around by pressing F3+T).  On 1.15.2+, this problem doesn't exist.  The 1.15.2+ system, which is more correct, won't be backported to 1.14.4 due to complexity of the changes required.  The 1.14.4 system is flawed but workable.
 
+***
+
 ### General Notes
 
 To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, or disable them by adding adding a false condition to the JSON: `{"conditions":[{"type": "forge:false"}]}`.
@@ -22,6 +24,8 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 * All vanilla tags: https://minecraft.gamepedia.com/Tag#List_of_tags
 * All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.18.x/src/generated/resources/data/forge/tags
 
+***
+
 ### Adding Machine Recipes
 
 * [Assembly System](#assembly-system)
@@ -31,6 +35,8 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 * [Pressure Chamber](#pressure-chamber)
 * [Refinery](#refinery)
 * [Thermopneumatic Processing Plant](#thermopneumatic-processing-plant)
+
+***
 
 #### Assembly System
 
@@ -58,6 +64,8 @@ Example recipe:
 * The `input` and `result` fields *may* contain a `count` tag; if omitted, the count will be one.
 * The `program` field *must* be one of `laser` or `drill`.
 
+***
+
 #### Explosion Crafting
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/explosion_crafting/<RECIPE_NAME>.json`
@@ -79,6 +87,8 @@ Example recipe:
 * All of the `input`, `result` and `loss_rate` fields *must* be present.
 * The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `loss_rate` field defines the average number of input items destroyed in the explosion, as a percentage.
+
+***
 
 #### Fluid Mixer
 
@@ -115,6 +125,8 @@ Example recipe:
 * The `pressure` field *must* be present
 * The `time` field is the processing time in ticks, and defaults to 200 (10 seconds) if absent
 
+***
+
 #### Heat Frame Cooling
 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/heat_frame_cooling/<RECIPE_NAME>.json`
@@ -145,6 +157,8 @@ Example recipe:
 * The `bonus_output` field is optional:
   * The `multiplier` field defines a chance for bonus output for every degree Kelvin that the actual temperature is below the threshold temperature. In the example above, at an actual temperature of 223K (50K below), there is a 50 x 0.01 = 0.5 = 50% chance for a second output item.
   * The `limit` field defines the maximum possible bonus; In the example above, it is never possible to get above a 75% chance for bonus output.
+
+***
 
 #### Pressure Chamber
 
@@ -184,6 +198,8 @@ Example recipe:
 * Each `results` field *must* have an `item` field and *may* have a `count` field (defaults to 1 if ommitted).
 * The `pressure` field defines the minimum pressure for the crafting operation to happen. If this is < 0, then the pressure chamber's pressure must be *lower* than the recipe's pressure; it is the absolute value that is considered.
 
+***
+
 #### Refinery 
 * 1.14.4 path: `data/<MOD_ID>/pneumaticcraft/machine_recipes/refinery/<RECIPE_NAME>.json`
 * 1.15.2+ path: `data/<MOD_ID>/recipes/refinery/<RECIPE_NAME>.json`
@@ -214,6 +230,8 @@ Example recipe:
 * The `results` field is a JSON array containing 2, 3, or 4 fluids
   * Each array element *must* contain `fluid` and `amount` fields.
 * Multiple Refinery recipes using the same input fluid are acceptable, as long as the number of output fluids differs; in this case, the recipe with the most output fluids (which can actually fit into the Refinery multiblock) takes precedence.
+
+***
 
 #### Thermopneumatic Processing Plant
 
