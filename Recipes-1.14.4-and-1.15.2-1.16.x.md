@@ -20,7 +20,7 @@ For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contai
 All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag and https://mcforge.readthedocs.io/en/latest/utilities/tags/ for more information on the tag system.  It is basically a replacement for the old Ore Dictionary used in 1.12.2.
 
 * All vanilla tags: https://minecraft.gamepedia.com/Tag#List_of_tags
-* All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.14.x/src/generated/resources/data/forge/tags
+* All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.18.x/src/generated/resources/data/forge/tags
 
 ### Adding Machine Recipes
 
