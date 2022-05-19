@@ -17,7 +17,7 @@ To create or modify recipes for PNC:R machines, add JSON recipe files to the dat
 
 For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field isn't needed in 1.14.4 (but it's not an error to have it).
 
-All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag and https://mcforge.readthedocs.io/en/latest/utilities/tags/ for more information on the tag system.  It is basically a replacement for the old Ore Dictionary used in 1.12.2.
+All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag and https://mcforge.readthedocs.io/en/latest/resources/server/tags/ for more information on the tag system, which effectively replaces the old Ore Dictionary used in 1.12.2.
 
 * All vanilla tags: https://minecraft.gamepedia.com/Tag#List_of_tags
 * All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.18.x/src/generated/resources/data/forge/tags
@@ -26,6 +26,7 @@ All recipes support item and (sometimes) fluid tags; see https://minecraft.gamep
 
 * [Assembly System](#assembly-system)
 * [Explosion Crafting](#explosion-crafting)
+* [Fluid Mixer](#fluid-mixer)
 * [Heat Frame Cooling](#heat-frame-cooling)
 * [Pressure Chamber](#pressure-chamber)
 * [Refinery](#refinery)
@@ -51,7 +52,7 @@ Example recipe:
 }
 ```
 
-* In 1.15.2, the `type` field *must* be one of `pneumaticcraft:assembly_laser` or `pneumaticcraft:assembly_drill`
+* In 1.15.2+, the `type` field *must* be one of `pneumaticcraft:assembly_laser` or `pneumaticcraft:assembly_drill`
 * All of the `input`, `result` and `program` tags *must* be present.
 * The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `input` and `result` fields *may* contain a `count` tag; if omitted, the count will be one.
@@ -78,6 +79,41 @@ Example recipe:
 * All of the `input`, `result` and `loss_rate` fields *must* be present.
 * The `input` and `result` fields *must* contain an `item` OR `tag` field.
 * The `loss_rate` field defines the average number of input items destroyed in the explosion, as a percentage.
+
+#### Fluid Mixer
+
+* 1.15.2+ path: `data/<MOD_ID>/recipes/fluid_mixer/<RECIPE_NAME>.json`
+
+Example recipe:
+
+```json
+{
+  "type": "pneumaticcraft:fluid_mixer",
+  "input1": {
+    "type": "pneumaticcraft:fluid",
+    "tag": "forge:plantoil",
+    "amount": 25
+  },
+  "input2": {
+    "type": "pneumaticcraft:fluid",
+    "tag": "forge:ethanol",
+    "amount": 25
+  },
+  "fluid_output": {
+    "fluid": "pneumaticcraft:biodiesel",
+    "amount": 50
+  },
+  "item_output": {
+    "item": "pneumaticcraft:glycerol"
+  },
+  "pressure": 2.0,
+  "time": 300
+}
+```
+* The `fluid1` and `fluid2` fields *must* be present
+* At least one of the `fluid_output` and `item_output` fields must be present
+* The `pressure` field *must* be present
+* The `time` field is the processing time in ticks, and defaults to 200 (10 seconds) if absent
 
 #### Heat Frame Cooling
 
