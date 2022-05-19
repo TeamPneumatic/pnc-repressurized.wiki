@@ -10,7 +10,7 @@ One noticeable effect of this is that on dedicated server on 1.14.4, machine rec
 
 ### General Notes
 
-To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, and even remove them by supplying a file with an empty JSON document: `{}`.
+To create or modify recipes for PNC:R machines, add JSON recipe files to the datapack, in the paths described in each machine-specific section below.  You can overwrite existing recipes, or disable them by adding adding a false condition to the JSON: `{"conditions":[{"type": "forge:false"}]}`.
 
 * For 1.14.4, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.14/src/main/resources/data/pneumaticcraft/pneumaticcraft/machine_recipes for all of the default machine recipes added by the mod.
 * For 1.16.5, see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.16.5/src/generated/resources/data/pneumaticcraft/recipes
