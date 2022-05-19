@@ -4,6 +4,7 @@
 
 * Placing a Logistics Requester Frame on an ME Interface makes any items provided by the PNC logistics system visible to the AE2 network as "craftable" items. Requesting those via AE2 will trigger a Logistics Drone or Logistics Module to deliver those items to the ME Interface.
 * Pneumatic Helmet item search functionality can see the items in an AE2 disk
+* Note: AE2 integration is currently not enabled on 1.18.2, since AE2 has basically rewritten its API
 
 ## Botania
 
