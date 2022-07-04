@@ -1,5 +1,11 @@
 # PneumaticCraft: Repressurized
 
+## Worldgen
+
+Oil Lake generation has changed in every version of Minecraft since 1.12.  These pages hopefully make it clearer
+
+* For [[1.19|Worldgen-1.19]]
+
 ## Custom Recipes
 
 PNC:R's recipe customisation has changed several times during the course of its development, so see one of the following pages:
