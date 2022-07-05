@@ -10,7 +10,7 @@ See https://minecraft.fandom.com/wiki/Configured_feature for more information on
 
 This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
 <details>
-<summary>Click to expand</summary>
+<summary>Click to show JSON</summary>
 
 ```json
 {
@@ -44,6 +44,9 @@ See https://minecraft.fandom.com/wiki/Placed_feature for more information on pla
 PneumaticCraft adds two separate placed features for oil lakes: one for surface generation, and one for underground generation. The purpose of this is to allow separate configuration of the frequency of surface and underground oil lakes. Default frequencies are the same as for vanilla surface and underground lava lakes (attempt once every 6 chunks to generate an underground lake, and once every 25 chunks to generate a surface lake)
 
 Default surface placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil_lake_surface.json`):
+<details>
+<summary>Click to show JSON</summary>
+
 ```json
 {
   "feature": "pneumaticcraft:oil_lake",
@@ -68,8 +71,12 @@ Default surface placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil
   ]
 }
 ```
+</details>
 
 Default underground placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil_lake_underground.json`):
+<details>
+<summary>Click to show JSON</summary>
+
 ```json
 {
   "feature": "pneumaticcraft:oil_lake",
@@ -132,6 +139,7 @@ Default underground placed feature (`data/pneumaticcraft/worldgen/placed_feature
   ]
 }
 ```
+</details>
 
 ### Custom placement filter
 
@@ -156,6 +164,9 @@ Note that a non-empty whitelist will cause the blacklist setting to be ignored; 
 #### Structure filtering
 
 Oil lakes will not generate within villages by default. This is controlled by the structure tag `pneumaticcraft:no_oil_lakes` - which is modifiable in `data/pneumaticcraft/tags/worldgen/structure/no_oil_lakes.json`:
+<details>
+<summary>Click to show JSON</summary>
+
 ```json
 {
   "values": [
@@ -163,4 +174,6 @@ Oil lakes will not generate within villages by default. This is controlled by th
   ]
 }
 ```
+</details>
+
 The default value prevents lake generation in any structure in the vanilla `minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `minecraft:mineshaft`, `minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
