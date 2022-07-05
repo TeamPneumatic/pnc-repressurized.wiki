@@ -6,7 +6,7 @@ In Minecraft 1.19, world generation is very much data-driven, with nearly everyt
 
 ### Configured Feature
 
-This can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
+This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
 ```json
 {
   "type": "minecraft:lake",
