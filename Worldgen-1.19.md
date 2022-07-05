@@ -137,6 +137,8 @@ You may have noticed in the placed feature JSONs above that a custom placement f
 
 There are two config settings in `pneumaticcraft-common.toml` (**Worldgen** section) which control which dimensions may include oil lakes. Both are empty by default, allowing oil lake gen to occur in any dimension (although generation by default is limited to overworld biomes - see next section for more information on that).
 
+#### Dimension whitelisting/blacklisting 
+
 ```
 [Worldgen]
         #Oil worldgen blacklist by dimension ID: add dimension ID's to this list if you don't want oil lake worldgen to happen there. You can wildcard this; e.g 'modid:*' blacklists ALL dimensions of namespace 'modid'.
@@ -146,3 +148,15 @@ There are two config settings in `pneumaticcraft-common.toml` (**Worldgen** sect
 ```
 
 Note that a non-empty whitelist will cause the blacklist setting to be ignored; lake generation will *only* happen in whitelisted dimensions in that case.
+
+#### Structure filtering
+
+Oil lakes will not generate within villages by default. This is controlled by the structure tag `pneumaticcraft:no_oil_lakes` - which is modifiable in `data/pneumaticcraft/tags/worldgen/structure/no_oil_lakes.json`:
+```json
+{
+  "values": [
+    "#minecraft:village"
+  ]
+}
+```
+The default value prevents lake generation in any structure in the vanilla `minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `minecraft:mineshaft`, `minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
