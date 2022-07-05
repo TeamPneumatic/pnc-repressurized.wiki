@@ -11,6 +11,7 @@ See https://minecraft.fandom.com/wiki/Configured_feature for more information on
 This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
 <details>
 <summary>Click to expand</summary>
+
 ```json
 {
   "type": "minecraft:lake",
