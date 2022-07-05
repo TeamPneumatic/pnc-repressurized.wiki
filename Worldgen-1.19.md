@@ -211,4 +211,19 @@ PneumaticCraft adds two biome modifiers: `data/pneumaticcraft/forge/biome_modifi
 ```
 </details>
 
-The only likely reason to edit either of these is to disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
+There are twolikely reasons to override either of these files:
+1. to disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
+1. to change the biomes in which oil lakes can appear; see following section
+
+### Filtering by Biome
+
+In the above two biome modifier JSONs, you will notice use of the `pneumaticcraft:has_surface_oil_lakes` and `pneumaticcraft:has_underground_oil_lakes` biome tags.  By default, these biome tags (`data/pneumaticcraft/tags/worldgen/biome/has_surface_oil_lakes.json` look like this:
+
+```json
+{
+  "values": [
+    "#minecraft:is_overworld"
+  ]
+}
+```
+in other worlds, any overworld biome allows oil lakes. You can override this with either specific biomes, or any other biome tag. *Documentation on the Minecraft Wiki for vanilla biome IDs and tags appears to be currently lacking*.
