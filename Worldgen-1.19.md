@@ -9,6 +9,8 @@ In Minecraft 1.19, world generation is very much data-driven, with nearly everyt
 See https://minecraft.fandom.com/wiki/Configured_feature for more information on configured features.
 
 This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
+<details>
+<summary>Click to expand</summary>
 ```json
 {
   "type": "minecraft:lake",
@@ -31,6 +33,7 @@ This file defines Oil lakes as a configured feature, using the generation code f
   }
 }
 ```
+</details>
 You probably won't want to make any changes here, although you could give oil lakes a custom barrier block if you wanted to (vanilla water lakes have no barrier block, while vanilla lava lakes use Stone as a barrier).
 
 ### Placed Oil Lake Features
