@@ -180,7 +180,7 @@ Oil lakes will not generate within villages by default. This is controlled by th
 
 The default value prevents lake generation in any structure in the vanilla `minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `minecraft:mineshaft`, `minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
 
-## Biome Modifier
+### Biome Modifier
 
 Biome Modifiers are a new Forge mechanism (added in 1.19) to allow mods to add features to biomes, remove features from biomes, and more. They are the standard data-driven way to add modded features to worlds as of 1.19. See https://forge.gemwire.uk/wiki/Biome_Modifiers for more information.
 
@@ -215,7 +215,7 @@ There are twolikely reasons to override either of these files:
 1. to disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
 1. to change the biomes in which oil lakes can appear; see following section
 
-### Filtering by Biome
+#### Filtering by Biome
 
 In the above two biome modifier JSONs, you will notice use of the `pneumaticcraft:has_surface_oil_lakes` and `pneumaticcraft:has_underground_oil_lakes` biome tags.  By default, these biome tags (`data/pneumaticcraft/tags/worldgen/biome/has_surface_oil_lakes.json` look like this:
 
