@@ -128,3 +128,9 @@ Underground placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil_lak
   ]
 }
 ```
+
+### Custom placement filter
+
+You may have noticed in the placed feature JSONs above that a custom placement filter is used: `pneumaticcraft:oil_lake_filter`. This filter serves two purposes:
+1. Config-driven whitelisting/blacklisting of oil lakes by dimension
+1. Prevention of placement of oil lakes within certain structures (by default, any village).
