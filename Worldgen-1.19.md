@@ -141,6 +141,8 @@ Default underground placed feature (`data/pneumaticcraft/worldgen/placed_feature
 ```
 </details>
 
+The most likely change you would want to make here is to edit the rarity of oil lakes, via the `minecraft:rarity_filter` field.
+
 ### Custom placement filter
 
 You may have noticed in the placed feature JSONs above that a custom placement filter is used: `pneumaticcraft:oil_lake_filter`. This filter serves two purposes:
@@ -177,3 +179,36 @@ Oil lakes will not generate within villages by default. This is controlled by th
 </details>
 
 The default value prevents lake generation in any structure in the vanilla `minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `minecraft:mineshaft`, `minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
+
+## Biome Modifier
+
+Biome Modifiers are a new Forge mechanism (added in 1.19) to allow mods to add features to biomes, remove features from biomes, and more. They are the standard data-driven way to add modded features to worlds as of 1.19. See https://forge.gemwire.uk/wiki/Biome_Modifiers for more information.
+
+PneumaticCraft adds two biome modifiers: `data/pneumaticcraft/forge/biome_modifier/oil_lake_surface.json` and `data/pneumaticcraft/forge/biome_modifier/oil_lake_underground.json`:
+
+<details>
+<summary>Click to show oil_lake_surface.json</summary>
+
+```json
+{
+  "type": "forge:add_features",
+  "biomes": "#pneumaticcraft:has_surface_oil_lakes",
+  "features": "pneumaticcraft:oil_lake_surface",
+  "step": "lakes"
+}
+```
+</details>
+<details>
+<summary>Click to show oil_lake_underground.json</summary>
+
+```json
+{
+  "type": "forge:add_features",
+  "biomes": "#pneumaticcraft:has_underground_oil_lakes",
+  "features": "pneumaticcraft:oil_lake_underground",
+  "step": "lakes"
+}
+```
+</details>
+
+The only likely reason to edit either of these is to disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
