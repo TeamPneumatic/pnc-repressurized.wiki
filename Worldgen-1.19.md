@@ -6,6 +6,8 @@ In Minecraft 1.19, world generation is very much data-driven, with nearly everyt
 
 ### Configured Feature
 
+See https://minecraft.fandom.com/wiki/Configured_feature for more information on configured features.
+
 This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
 ```json
 {
@@ -30,3 +32,97 @@ This file defines Oil lakes as a configured feature, using the generation code f
 }
 ```
 You probably won't want to make any changes here, although you could give oil lakes a custom barrier block if you wanted to (vanilla water lakes have no barrier block, while vanilla lava lakes use Stone as a barrier).
+
+### Placed Features
+
+PneumaticCraft adds two separate placed features for oil lakes: one for surface generation, and one for underground generation. The purpose of this is to allow separate configuration of the frequency of surface and underground oil lakes. Default frequencies are the same as for vanilla surface and underground lava lakes (attempt once every 6 chunks to generate an underground lake, and once every 25 chunks to generate a surface lake)
+
+Surface placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil_lake_surface.json`):
+```json
+{
+  "feature": "pneumaticcraft:oil_lake",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 25
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "pneumaticcraft:oil_lake_filter"
+    }
+  ]
+}
+```
+
+Underground placed feature (`data/pneumaticcraft/worldgen/placed_feature/oil_lake_underground.json`):
+```json
+{
+  "feature": "pneumaticcraft:oil_lake",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "below_top": 0
+        },
+        "min_inclusive": {
+          "absolute": 0
+        }
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "direction_of_search": "down",
+      "max_steps": 32,
+      "target_condition": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            }
+          },
+          {
+            "type": "minecraft:inside_world_bounds",
+            "offset": [
+              0,
+              -5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:surface_relative_threshold_filter",
+      "heightmap": "OCEAN_FLOOR_WG",
+      "max_inclusive": -5
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "pneumaticcraft:oil_lake_filter"
+    }
+  ]
+}
+```
