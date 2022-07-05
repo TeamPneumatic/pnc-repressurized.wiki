@@ -1,6 +1,6 @@
 # Oil Lake Generation in PNC:R 4.x (for Minecraft 1.19)
 
-In Minecraft 1.19, world generation is very much data-driven, with nearly everything defined in JSON files. PneumaticCraft oil lake genertion is no exception to this, and is almost completely controlled by datapack and JSON files. This page explains how oil lake generation can be configured and modified.
+In Minecraft 1.19, world generation is very much data-driven, with nearly everything defined in JSON files. PneumaticCraft oil lake generation is no exception to this, and is almost completely controlled by datapack and JSON files. This page explains how oil lake generation can be configured and modified.
 
 ## JSON files
 
@@ -178,7 +178,7 @@ Oil lakes will not generate within villages by default. This is controlled by th
 ```
 </details>
 
-The default value prevents lake generation in any structure in the vanilla `minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `minecraft:mineshaft`, `minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
+The default value prevents lake generation in any structure in the vanilla `#minecraft:village` tag, which is the five biome-specific villages (plains, desert, taiga, savanna and snowy). Other vanilla structure ID's and tags are available, e.g. `#minecraft:mineshaft`, `#minecraft:shipwreck`, etc., and mods may add further structure ID's and tags if they add custom structures.
 
 ### Biome Modifier
 
@@ -211,13 +211,13 @@ PneumaticCraft adds two biome modifiers: `data/pneumaticcraft/forge/biome_modifi
 ```
 </details>
 
-There are twolikely reasons to override either of these files:
-1. to disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
-1. to change the biomes in which oil lakes can appear; see following section
+There are two likely reasons to override either of these files:
+1. To disable oil lake generation entirely; override the biome modifier with `"type": "forge:none"`.
+1. To change the biomes in which oil lakes can appear; see following section...
 
 #### Filtering by Biome
 
-In the above two biome modifier JSONs, you will notice use of the `pneumaticcraft:has_surface_oil_lakes` and `pneumaticcraft:has_underground_oil_lakes` biome tags.  By default, these biome tags (`data/pneumaticcraft/tags/worldgen/biome/has_surface_oil_lakes.json` look like this:
+In the above two biome modifier JSONs, you will notice use of the `#pneumaticcraft:has_surface_oil_lakes` and `#pneumaticcraft:has_underground_oil_lakes` biome tags.  By default, these biome tags (`data/pneumaticcraft/tags/worldgen/biome/has_surface_oil_lakes.json` and `.../has_underground_oil_lakes.json`) look like this:
 
 ```json
 {
