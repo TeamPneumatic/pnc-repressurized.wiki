@@ -74,7 +74,7 @@ If in doubt about syntax, it may be useful to add the item of interest as a play
 
 ### Player Filtering
 
-This is a feature only supported in 1.16.5 (2.14.3 and later).  Offers can be limited by properties of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category by default, and potentially by other properties too; as of 2.14.5, Gamestages stages are supported.  API exists to register custom player filters.
+This is a feature only supported in 1.16.5+ (2.14.3 and later).  Offers can be limited by properties of the player using the tablet. They can be whitelisted or blacklisted by a combination of the player's current dimension ID and/or biome category by default, and potentially by other properties too; as of 2.14.5, Gamestages stages are supported.  API exists to register custom player filters.
 
 Example whitelisted offer - trading diamonds for lava, but only if the player is in a "river" biome AND in the overworld:
 ```json
