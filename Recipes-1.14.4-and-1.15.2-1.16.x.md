@@ -87,7 +87,8 @@ Example recipe:
 }
 ```
 * All of the `input`, `result` and `loss_rate` fields *must* be present.
-* The `input` and `result` fields *must* contain an `item` OR `tag` field.
+* The `input` field *must* contain an `item` OR `tag` field.
+* The `outputs` fields is an array of `item` objects.
 * The `loss_rate` field defines the average number of input items destroyed in the explosion, as a percentage.
 
 ***
