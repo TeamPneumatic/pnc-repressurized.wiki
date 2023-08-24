@@ -78,10 +78,12 @@ Example recipe:
   "input": {
     "tag": "forge:ingots/iron"
   },
-  "result": {
-    "item": "pneumaticcraft:ingot_iron_compressed"
-  },
-  "loss_rate": 20
+  "loss_rate": 20,
+  "results": [
+    {
+      "item": "pneumaticcraft:ingot_iron_compressed"
+    }
+  ]
 }
 ```
 * All of the `input`, `result` and `loss_rate` fields *must* be present.
