@@ -4,7 +4,7 @@
 
 Oil Lake generation has changed in every version of Minecraft since 1.12.  These pages hopefully make it clearer
 
-* For [[1.19|Worldgen-1.19]]
+* For [[1.19 & 1.20|Worldgen-1.19]]
 
 ## Custom Recipes
 
