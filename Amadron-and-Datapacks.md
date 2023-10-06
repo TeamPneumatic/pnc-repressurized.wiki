@@ -2,7 +2,7 @@
 
 As of 1.15.2, the Amadron system has moved to using [[datapacks|Datapack Overview]] for all core Amadron trades. You can add or modify Amadron offers by adding JSON files to your datapack, under `data/<MODID>/recipes/amadron/`.
 
-See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.16.5/src/generated/resources/data/pneumaticcraft/recipes/amadron for the default Amadron offers added by the mod.
+See https://github.com/TeamPneumatic/pnc-repressurized/tree/1.20.1/src/generated/resources/data/pneumaticcraft/recipes/amadron for the default Amadron offers added by the mod.
 
 ## JSON format
 
