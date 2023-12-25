@@ -85,6 +85,7 @@ Example whitelisted offer - trading diamonds for lava, but only if the player is
      "and": {
         "dimensions": [ "minecraft:overworld" ],
         "biome_categories": [ "river" ]
+        "gamestages": { "any": [ "stage1", "stage2" ] }
      }
   }
 }
@@ -94,6 +95,7 @@ Example whitelisted offer - trading diamonds for lava, but only if the player is
 * At least one key (e.g. `dimensions`, `biome_categories` ...) must be specified
 * Keys are combined with either `and` or `or`, with the obvious meaning
   * If you only specify one key, then the logical operator doesn't matter (but must still be used)
+* The `gamestages` matchers takes an `"any": [ ... ]` or `"all": [ ... ]` argument, where you can give one or more stage names that the player must have 
 * A valid list of biome categories can be found [on the official Minecraft Wiki](https://minecraft.fandom.com/wiki/Biome/JSON_format) (see the **category** tag)
 * As of 2.14.5, custom matchers can be registered via API.  Builtin matcher keys are `pneumaticcraft:dimensions`, `pneumaticcraft:biome_categories`, and (if Gamestages is installed) `pneumaticcraft:gamestages`.  Matcher keys are resource locations, e.g. "pneumaticcraft:dimensions", but if the namespace is omitted, "pneumaticcraft" is the default, so a plain "dimensions" will also work, as in the example above.
 
