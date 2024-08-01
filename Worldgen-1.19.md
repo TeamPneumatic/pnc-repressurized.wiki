@@ -6,7 +6,7 @@ In Minecraft 1.19, world generation is very much data-driven, with nearly everyt
 
 ### Configured Oil Lake Feature
 
-See https://minecraft.fandom.com/wiki/Configured_feature for more information on configured features.
+See https://minecraft.wiki/w/Configured_feature for more information on configured features.
 
 This file defines Oil lakes as a configured feature, using the generation code from `minecraft:lake`, and can be found in `data/pneumaticcraft/worldgen/configured_feature/oil_lake.json`:
 <details>
@@ -39,7 +39,7 @@ You probably won't want to make any changes here, although you could give oil la
 
 ### Placed Oil Lake Features
 
-See https://minecraft.fandom.com/wiki/Placed_feature for more information on placed features.
+See https://minecraft.wiki/w/Placed_feature for more information on placed features.
 
 PneumaticCraft adds two separate placed features for oil lakes: one for surface generation, and one for underground generation. The purpose of this is to allow separate configuration of the frequency of surface and underground oil lakes. Default frequencies are the same as for vanilla surface and underground lava lakes (attempt once every 6 chunks to generate an underground lake, and once every 25 chunks to generate a surface lake)
 
