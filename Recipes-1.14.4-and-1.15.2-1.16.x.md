@@ -19,9 +19,9 @@ To create or modify recipes for PNC:R machines, add JSON recipe files to the dat
 
 For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contain the correct `pneumaticcraft:<recipe_type>` value.  The correct value is shown in each example recipe below.  The `type` field isn't needed in 1.14.4 (but it's not an error to have it).
 
-All recipes support item and (sometimes) fluid tags; see https://minecraft.gamepedia.com/Tag and https://mcforge.readthedocs.io/en/latest/resources/server/tags/ for more information on the tag system, which effectively replaces the old Ore Dictionary used in 1.12.2.
+All recipes support item and (sometimes) fluid tags; see https://minecraft.wiki/w/Tag and https://mcforge.readthedocs.io/en/latest/resources/server/tags/ for more information on the tag system, which effectively replaces the old Ore Dictionary used in 1.12.2.
 
-* All vanilla tags: https://minecraft.gamepedia.com/Tag#List_of_tags
+* All vanilla tags: https://minecraft.wiki/w/Tag#List_of_tags
 * All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.18.x/src/generated/resources/data/forge/tags
 
 ***
