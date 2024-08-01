@@ -229,8 +229,9 @@ In the above two biome modifier JSONs, you will notice use of the `#pneumaticcra
 in other worlds, any overworld biome allows oil lakes. You can override this with either specific biomes, or any other biome tag.
 
 See:
-* https://minecraft.fandom.com/wiki/Biome#Biome_IDs for a list of all default (vanilla) Biome IDs
-* https://minecraft.fandom.com/wiki/Tag#Biomes for a list of all default Biome tags
-* https://github.com/MinecraftForge/MinecraftForge/tree/1.19.x/src/generated/resources/data/forge/tags/worldgen/biome for all the extra tags added by Forge
+* https://minecraft.wiki/w/Biome#Biome_IDs for a list of all default (vanilla) Biome IDs
+* https://minecraft.wiki/w/Tag#Biomes for a list of all default Biome tags
+* https://github.com/MinecraftForge/MinecraftForge/tree/1.19.x/src/generated/resources/data/forge/tags/worldgen/biome for all the extra tags added by Forge (1.19/1.20)
+* https://github.com/neoforged/NeoForge/tree/1.21.x/src/generated/resources/data/c/tags/worldgen/biome for all the extra tags added by NeoForge (1.21+)
 
 Mods may of course add many more biomes and tags.
