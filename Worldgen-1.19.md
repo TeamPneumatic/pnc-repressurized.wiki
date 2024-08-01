@@ -226,7 +226,7 @@ In the above two biome modifier JSONs, you will notice use of the `#pneumaticcra
   ]
 }
 ```
-in other worlds, any overworld biome allows oil lakes. You can override this with either specific biomes, or any other biome tag.
+in other words, any overworld biome allows oil lakes. You can override this with either specific biomes, or any other biome tag.
 
 See:
 * https://minecraft.wiki/w/Biome#Biome_IDs for a list of all default (vanilla) Biome IDs
