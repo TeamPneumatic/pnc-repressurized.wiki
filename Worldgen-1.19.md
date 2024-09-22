@@ -1,4 +1,4 @@
-# Oil Lake Generation in PNC:R 4.x (for Minecraft 1.19)
+# Oil Lake Generation in PNC:R 4.x (for Minecraft 1.19 and later)
 
 In Minecraft 1.19, world generation is very much data-driven, with nearly everything defined in JSON files. PneumaticCraft oil lake generation is no exception to this, and is almost completely controlled by [datapack](https://minecraft.wiki/w/Data_pack) and JSON files. This page explains how oil lake generation can be configured and modified.
 
