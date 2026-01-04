@@ -260,7 +260,7 @@ Example recipe (1.15.2+):
   },
   "temperature": {
     "min_temp": 373
-  }
+  },
   "fluid_output": {
     "fluid": "pneumaticcraft:lubricant",
     "amount": 1000
