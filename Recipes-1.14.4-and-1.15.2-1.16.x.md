@@ -21,6 +21,8 @@ For *all* recipe types, the `type` field is mandatory in 1.15.2+ and must contai
 
 All recipes support item and (sometimes) fluid tags; see https://minecraft.wiki/w/Tag and https://mcforge.readthedocs.io/en/latest/resources/server/tags/ for more information on the tag system, which effectively replaces the old Ore Dictionary used in 1.12.2.
 
+For 1.21.1 and onward, fluid ingredients no longer need a `"type": "pneumaticcraft:fluid"` field since they use the NeoForge fluid ingredient type.
+
 * All vanilla tags: https://minecraft.wiki/w/Tag#List_of_tags
 * All Forge-added tags: https://github.com/MinecraftForge/MinecraftForge/tree/1.18.x/src/generated/resources/data/forge/tags
 
