@@ -30,7 +30,7 @@ For 1.21.1 and onward, fluid ingredients no longer need a `"type": "pneumaticcra
 
 ### Adding Machine Recipes
 
-Note: some example recipes below apply to 1.20 and older only; see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.20.1/src/generated/resources/data/pneumaticcraft/recipes for recipe formats in 1.21. Some format changes were necessary due to pervasive use of codec and stream codecs.
+Note: some example recipes below apply to 1.20 and older only; see https://github.com/TeamPneumatic/pnc-repressurized/tree/1.21/src/generated/resources/data/pneumaticcraft/recipe for recipe formats in 1.21. Some format changes were necessary due to pervasive use of codec and stream codecs.
 
 * [Assembly System](#assembly-system)
 * [Explosion Crafting](#explosion-crafting)
